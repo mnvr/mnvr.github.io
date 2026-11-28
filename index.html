@@ -12,6 +12,69 @@
   <style>
     :root {
       color-scheme: light dark;
+      font: 17px/1.55 system-ui, sans-serif;
+    }
+
+    @view-transition {
+      navigation: auto;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      max-width: 34em;
+      min-height: calc(100dvh - 5em);
+      margin: 0 auto;
+      padding: 3.5em 1.25em 1.5em;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    h2,
+    time,
+    footer {
+      color: color-mix(in srgb, CanvasText 55%, Canvas);
+      font-size: 0.82em;
+      font-weight: 400;
+    }
+
+    h2 {
+      margin: 2.5em 0 0.5em;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      padding: 0.2em 0 0.2em 4.25rem;
+      text-indent: -4.25rem;
+    }
+
+    time {
+      display: inline-block;
+      width: 4.25rem;
+      text-indent: 0;
+    }
+
+    footer {
+      display: flex;
+      gap: 1.25em;
+      margin-top: auto;
+      padding-top: 4em;
     }
   </style>
 
@@ -19,13 +82,15 @@
 
 <body>
 
-  <p>Hi, I'm Manav. I sometimes write here.</p>
+  <main>
+    <p>Hi, I&rsquo;m Manav. I sometimes write here.</p>
 
-  <h2>Recents</h2>
-
-  <p>Playing RDR2</p>
-
-  <hr>
+    <h2>2026</h2>
+    <ul>
+      <li><time datetime="2026-11-21">Nov 21</time><a href="/p/red-dead-redemption-2">Red Dead Redemption 2</a></li>
+      <li><time datetime="2026-11-12">Nov 12</time>Playing RDR2</li>
+    </ul>
+  </main>
 
   <footer>
     <a href="/about">About</a>

@@ -11,6 +11,61 @@
   <style>
     :root {
       color-scheme: light dark;
+      font: 17px/1.55 system-ui, sans-serif;
+    }
+
+    @view-transition {
+      navigation: auto;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      max-width: 34em;
+      min-height: calc(100dvh - 5em);
+      margin: 0 auto;
+      padding: 3.5em 1.25em 1.5em;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.25em;
+      font-weight: 600;
+    }
+
+    h2,
+    footer {
+      color: color-mix(in srgb, CanvasText 55%, Canvas);
+      font-size: 0.82em;
+      font-weight: 400;
+    }
+
+    h2 {
+      margin: 2.5em 0 0.5em;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      padding-block: 0.2em;
+    }
+
+    footer {
+      margin-top: auto;
+      padding-top: 4em;
     }
   </style>
 
@@ -18,29 +73,23 @@
 
 <body>
 
-  <h1>About</h1>
+  <main>
+    <h1>About</h1>
 
-  <h2>Elsewhere</h2>
+    <h2>Elsewhere</h2>
+    <ul>
+      <li><a href="https://github.com/mnvr" target="_blank">GitHub</a></li>
+      <li><a href="https://x.com/mnvrth" target="_blank">X</a></li>
+    </ul>
 
-  <ul>
-    <li><a href="https://github.com/mnvr" target="_blank">GitHub</a></li>
-    <li><a href="https://x.com/mnvrth" target="_blank">X</a></li>
-  </ul>
-
-  <h2>Archives</h2>
-
-  <ul>
-    <li><a href="/2026/2">2026 - 2</a></li>
-    <li><a href="/2026-a">2026 - 1</a></li>
-    <li><a href="/25-3">2025 - 3</a></li>
-    <li><a href="/25-2">2025 - 2</a></li>
-    <li><a href="/25-1">2025 - 1</a></li>
-  </ul>
-
-  <hr>
+    <h2>Archive</h2>
+    <ul>
+      <li><a href="/2026/2">2025-26</a></li>
+    </ul>
+  </main>
 
   <footer>
-    <a href="/">Home</a>
+    <a href="/">Manav Rathi</a>
   </footer>
 
 </body>
