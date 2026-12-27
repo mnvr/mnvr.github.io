@@ -9,3 +9,5 @@ Sources:
 * `red-dead-redemption-2.jpg` - The game has a photo mode to capture moments. One of the photos I took in game.
 
 * `philip-k-dick-collected-short-stories-volume-ii.jpg` - A photo I took of the book, cropped and tweaked.
+
+* `delhi-to-bangalore.jpg` - A screenshot of my trip in Polarsteps/Mapbox, cropped and cleaned up.
